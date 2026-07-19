@@ -1,0 +1,11 @@
+# Customer Memory
+- customer_name:
+- phone:
+- province:
+- source_page:
+- customer_status:
+- products_interested:
+- products_bought:
+- last_order:
+- preferences:
+- follow_up_note:
